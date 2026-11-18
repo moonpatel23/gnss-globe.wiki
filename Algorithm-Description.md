@@ -225,7 +225,7 @@ A = (\sqrt{A})^2, \quad n = \sqrt{\mu / A^3} + \Delta n, \quad t_k = t - t_{oe},
 Kepler's equation, solved by Newton iteration (at most 12 steps, stop when the step is under 10⁻¹³ rad), then true anomaly and argument of latitude:
 
 ```math
-M_k = E_k - e\sin E_k, \qquad \nu_k = \operatorname{atan2}\!\left(\sqrt{1-e^2}\,\sin E_k,\; \cos E_k - e\right), \qquad \Phi_k = \nu_k + \omega
+M_k = E_k - e\sin E_k, \qquad \nu_k = \mathrm{atan2}\left(\sqrt{1-e^2}\,\sin E_k,\; \cos E_k - e\right), \qquad \Phi_k = \nu_k + \omega
 ```
 
 Second-harmonic corrections:
