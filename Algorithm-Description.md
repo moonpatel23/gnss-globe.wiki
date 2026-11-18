@@ -93,7 +93,7 @@ Satellites with elevation ≤ 0, or with azimuth and elevation both 0 (no direct
 | BeiDou MEO | 27 906 |
 | BeiDou GEO/IGSO (PRN 1–10, 13, 16, 31, 38–40, 56, 59–63), SBAS, QZSS, NavIC | 42 164 |
 
-Direction is as good as Android reports it, about 0.1°, which is roughly 40–70 km sideways at 20 000–40 000 km range. A check with WAAS at 125° W seen from Denver (az 209.8°, el 39.8°) placed the dot on the equator at 125.000° W, 0 m from truth.
+Direction is as good as Android reports it, about 0.1°, which is roughly 40–70 km sideways at 20 000–40 000 km range. A check with WAAS at 125° W seen from Kennedy Space Center (az 244.0°, el 31.5°) placed the dot on the equator at 125.000° W, 0 m from truth.
 
 ## Navigation message decoding
 
@@ -434,8 +434,8 @@ Toolchain: Android Gradle Plugin 8.7.3, Kotlin 2.0.21, compile and target SDK 35
 | Android code | All Kotlin compiled against the Android 15 (API 35) `android.jar` | Compiles |
 | Orbit propagation | Compared with an independent implementation of the same equations | Positions matched |
 | Orbit tracks | Plane fit and closure of one period | 8 km off-plane, 7.5 km closure, 0 m at the satellite |
-| GEO placement | WAAS at 125° W seen from Denver | 0 m from true position |
-| CelesTrak matching | Headless browser: GLONASS, Galileo, BeiDou MEO and GEO with ±0.2° direction noise | 11 of 11 paired correctly |
+| GEO placement | WAAS at 125° W seen from Kennedy Space Center | 0 m from true position |
+| CelesTrak matching | Headless browser, receiver at Kennedy Space Center: GLONASS, Galileo, BeiDou MEO and GEO, QZSS with ±0.2° direction noise | 12 of 12 paired correctly in each of three runs |
 | Signal naming | Synthetic status and measurement sets | L1 C/A, L1C, B1I, B1C labelled correctly |
 | Page | Headless Chrome with real Cesium at 1280 × 800 and 640 × 760 | All tabs render, no script errors |
 | End to end | GitHub build installed on a Galaxy Tab S11 | Runs |
